@@ -1,0 +1,117 @@
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f0f3fa;
+    padding: 30px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #526da8;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+}
+
+form {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+form div {
+    margin-bottom: 18px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 7px;
+}
+
+input, select, textarea {
+    font-size: 16px;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+.options {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.options label {
+    margin: 0 12px 0 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+.agreement {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.agreement label {
+    margin: 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    font-size: 15px;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: #6686c5;
+    color: white;
+}
+
+.reset-btn {
+    background-color: #e5e5e5;
+    color: #333;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#result {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 15px;
+    color: #526da8;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 10px;
+}

@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя анкета</title>
+    <link rel="stylesheet" href="forms.css">
+</head>
+<body>
+
+    <h1>Мої навчальні вподобання</h1>
+    <p class="subtitle">Заповніть невелику анкету про себе!</p>
+
+    <form id="myForm">
+
+        <div>
+            <label for="name">Ваше ім'я</label>
+            <input type="text" name="name" id="name"
+                   placeholder="Введіть Ваше ім'я" required>
+        </div>
+
+        <div>
+            <label>Що Вам більше подобається?</label>
+            <div class="options">
+                <input type="radio" name="like" value="Котики" id="likeCats">
+                <label for="likeCats">Котики</label>
+
+                <input type="radio" name="like" value="Песики" id="likeDogs">
+                <label for="likeDogs">Песики</label>
+            </div>
+        </div>
+
+        <div>
+            <label for="education">Де Ви зараз навчаєтесь?</label>
+            <select name="education" id="education">
+                <option value="Не вказано">Не вказано</option>
+                <option value="У школі">У школі</option>
+                <option value="У ВНЗ">У ВНЗ</option>
+                <option value="Інше">Інше</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="subject">Ваш улюблений навчальний предмет</label>
+            <input type="text" name="subject" id="subject"
+                   placeholder="Наприклад, історія">
+        </div>
+
+        <div>
+            <label for="comment">Що Ви хотіли б вивчити нового?</label>
+            <textarea name="comment" id="comment"
+                      placeholder="Напишіть свою відповідь..."></textarea>
+        </div>
+
+        <div class="agreement">
+            <input type="checkbox" name="agree" id="agree">
+            <label for="agree">Погоджуюсь на обробку введених даних</label>
+        </div>
+
+        <div class="buttons">
+            <button type="reset" class="reset-btn">Очистити форму</button>
+            <button type="submit" class="submit-btn">Відправити дані</button>
+        </div>
+
+    </form>
+
+    <div id="result"></div>
+
+    <script src="forms.js"></script>
+</body>
+</html>
